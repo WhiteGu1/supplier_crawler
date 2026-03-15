@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+
+# 环境变量（含密码，不上传）
+.env
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 爬取的图片
+images/
+
+# 日志
+*.log
+crawler.log
+
+# 临时文件
+*.tmp
+*.bak
+uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright浏览器缓存
+.playwright/
